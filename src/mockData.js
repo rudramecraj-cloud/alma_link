@@ -1,0 +1,5 @@
+export const MOCK_ALUMNI = [
+  { id: 1, name: "Sarah Jenkins", classOf: "2018", role: "Staff Engineer", company: "Google", location: "San Francisco, CA", industry: "Tech", image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330", story: "From local graduate to leading infrastructure teams at Google, Sarah credits her engineering capstone project for her career trajectory." },
+  { id: 2, name: "Alex Rivera", classOf: "2020", role: "Product Designer", company: "Airbnb", location: "New York, NY", industry: "Design", image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d", story: "Alex leveraged the alumni network to secure his first internship, now he reshapes global travel experiences at Airbnb." },
+  { id: 3, name: "Elena Rostova", classOf: "2015", role: "Data Scientist", company: "Netflix", location: "London, UK", industry: "Tech", image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80", story: "Elena pivoted from pure mathematics to streaming algorithmics, proving that learning never stops outside the classroom." }
+];

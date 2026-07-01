@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Tell Tailwind v4 that we want to control dark mode using a class name */
+@variant dark (&:where(.dark, .dark *));
+
+/* Custom rules for our body background and text */
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark {
+  background-color: #0f172a;
+  color: #f8fafc;
+}
