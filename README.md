@@ -94,30 +94,6 @@ npm run dev
 
 Open your browser and visit the local URL displayed in the terminal (typically `http://localhost:5173`).
 
----
-
-## 📸 Screenshots
-
-Add screenshots of:
-
-* Landing Page
-* Alumni Directory
-* Alumni Profile
-* Registration Form
-* Dark Mode
-
-Example:
-
-```
-README-assets/
-├── landing.png
-├── directory.png
-├── profile.png
-└── register.png
-```
-
----
-
 ## 🎯 Future Enhancements
 
 * User authentication
