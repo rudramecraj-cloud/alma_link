@@ -91,7 +91,7 @@ export default function App() {
     <div className={`min-h-screen ${shellClass} transition-colors duration-500 relative overflow-x-hidden selection:bg-[#B08A6A]/20 antialiased font-sans`}>
       
     {/* 🌄 BACKGROUND IMAGE LAYER */}
-  <div className="fixed inset-0 bg-cover bg-center scale-105" style={{backgroundImage: "url('public/alumni-hero.png')", filter: "blur(2px)", transform: "scale(1.1)",}}/>
+  <div className="fixed inset-0 bg-cover bg-center scale-105" style={{backgroundImage: "url('/alumni-hero.png')", filter: "blur(2px)", transform: "scale(1.1)",}}/>
 
 {/* 🌑 DARK OVERLAY */}
 <div className="fixed inset-0 bg-black/60" />
