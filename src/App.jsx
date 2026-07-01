@@ -215,7 +215,7 @@ export default function App() {
                 </button>
                 <button onClick={() => setActiveTab('register')} className={`p-5 text-left rounded-xl ${subSurfaceClass} hover:border-[#C9A27E] shadow-sm hover:shadow-[0_8px_25px_rgba(0,0,0,0.18)] transition-all group transform hover:-translate-y-0.5`}>
                   <p className={`font-bold ${accentTextClass} group-hover:underline flex items-center gap-1`}>Join Onboarding Registry →</p>
-                  <p className={`text-xs ${mutedTextClass} mt-1.5 leading-relaxed`}>Inject your professional card profile explicitly into the live database.</p>
+                  <p className={`text-xs ${mutedTextClass} mt-1.5 leading-relaxed`}>Create your alumni profile and connect with fellow graduates.</p>
                 </button>
               </div>
             </div>
